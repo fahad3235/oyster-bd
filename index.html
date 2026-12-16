@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oyster BD — ঝিনুক</title>
+<meta name="description" content="Offline bilingual EN/Bangla field guide to the oysters of Bangladesh — verified facts, species, identify, growth tools, sighting log, quiz.">
+<link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<header><div class="wrap">
+<div class="shell" aria-hidden="true"><span></span><span></span><span></span></div>
+<h1 id="title">Oyster BD</h1><p id="subtitle" class="sub"></p>
+<button id="langBtn" type="button">বাংলা</button>
+<nav id="tabs" aria-label="Sections"></nav>
+</div></header>
+<main class="wrap">
+<section id="tab-guide"></section>
+<section id="tab-species" hidden>
+<div class="row"><input id="q" type="search" aria-label="Search species">
+<select id="kind" aria-label="Group"><option value="all">All</option><option value="true">True oysters</option><option value="relative">Relatives</option></select></div>
+<div id="spList" class="grid"></div><p id="spEmpty" class="empty" hidden></p>
+</section>
+<section id="tab-identify" hidden><div id="idBox"></div>
+<button id="idBtn" type="button"></button><div id="idOut" aria-live="polite"></div></section>
+<section id="tab-tools" hidden>
+<div class="grid">
+<div class="card"><h3 id="growTitle"></h3><p id="growHelp"></p>
+<div class="row"><select id="gSite" aria-label="Site"><option value="sonadia">Sonadia</option><option value="kutubdia">Kutubdia</option></select>
+<input id="gMonths" type="number" min="1" max="60" value="12" aria-label="Months">
+<input id="gStart" type="number" min="0" max="30" step="0.1" value="1" aria-label="Starting shell length in cm">
+<button id="gBtn" type="button"></button></div><p id="gOut" class="msg" aria-live="polite"></p></div>
+<div class="card"><h3 id="spatTitle"></h3><p id="spatHelp"></p><div id="spatTable"></div></div>
+</div></section>
+<section id="tab-log" hidden>
+<div class="row"><select id="lSpecies" aria-label="Species"></select>
+<input id="lDate" type="date" aria-label="Date">
+<input id="lPlace" type="text" maxlength="80" aria-label="Place">
+<input id="lCount" type="number" min="1" max="999" value="1" aria-label="Count">
+<button id="lAdd" type="button"></button></div>
+<p id="lMsg" class="msg" aria-live="polite"></p><div id="lStats"></div><div id="lList"></div>
+<div class="row"><button id="lExport" type="button"></button>
+<label class="btnlike"><span id="lImportLabel"></span><input id="lImport" type="file" accept="application/json" hidden></label>
+<button id="lClear" type="button"></button></div>
+</section>
+<section id="tab-quiz" hidden><div id="quizBox"></div>
+<button id="qBtn" type="button"></button><p id="qOut" aria-live="polite"></p></section>
+</main>
+<footer class="wrap"><p id="foot"></p></footer>
+<script src="js/core.js"></script><script src="js/app.js"></script>
+</body></html>
